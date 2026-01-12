@@ -1,0 +1,8 @@
+uppy_overrides:
+  js:
+    js/uppy-overrides.js: {}
+  css:
+    theme:
+      css/uppy-overrides.css: {}
+  dependencies:
+    - file_uploader_uppy/widget

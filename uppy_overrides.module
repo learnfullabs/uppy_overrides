@@ -1,0 +1,13 @@
+<?php
+
+/**
+ * @file
+ * Global attachment of the Uppy overrides library.
+ */
+
+/**
+ * Implements hook_page_attachments().
+ */
+function uppy_overrides_page_attachments(array &$attachments) {
+  $attachments['#attached']['library'][] = 'uppy_overrides/uppy_overrides';
+}

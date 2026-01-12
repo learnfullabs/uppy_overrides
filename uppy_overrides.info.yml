@@ -1,0 +1,7 @@
+name: Uppy Overrides
+description: Custom overrides for Uppy for Camerise.
+package: Camerise
+type: module
+core_version_requirement: ^9.5 || ^10 || ^11
+dependencies:
+  - file_uploader_uppy
